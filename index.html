@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#F0EFEB" />
-<meta name="description" content="Varshitha Kondeti — machine learning engineer: Python, PyTorch, computer vision, LLMs and MLOps. Experience, projects and more." />
+<meta name="description" content="Varshitha Kondeti — machine learning engineer working on ML and LLMs: Python, PyTorch, computer vision, RAG and MLOps." />
 <title>Varshitha</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -62,13 +62,13 @@ button{font:inherit;color:inherit}
 @media (max-width:767px){ .wrap{padding-left:52px;padding-right:18px} }
 
 section{position:relative}
-.sec{padding-block:clamp(72px,10vw,130px);overflow:clip}
+.sec{padding-block:clamp(64px,8vw,112px);overflow:clip}
 .sec-label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);position:absolute;bottom:18px;left:max(var(--gutter),120px)}
 @media (max-width:767px){ .sec-label{left:52px} }
 
 /* Type */
 .display{font-family:var(--f-display);font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;
-  font-size:clamp(3rem,1.6rem + 6vw,6.4rem);margin:0}
+  font-size:clamp(2.8rem,1.6rem + 5vw,5.6rem);margin:0}
 .hand{font-family:var(--f-hand);font-weight:500}
 .sub-hand{font-family:var(--f-hand);font-size:clamp(1.35rem,1.1rem + 1vw,2rem);color:var(--muted);margin:.35rem 0 0;line-height:1.2}
 .mono{font-family:var(--f-mono)}
@@ -129,8 +129,9 @@ body.hide-ph .ph{outline:none}
 .drawer a.dl{display:flex;justify-content:space-between;align-items:center;min-height:54px;border-bottom:1.5px dashed rgba(0,0,0,.15);
   font-family:var(--f-display);text-transform:uppercase;font-size:1.6rem;text-decoration:none}
 .drawer a.dl span{font-family:var(--f-mono);font-size:.7rem;color:var(--soft)}
+div.nav-cta{display:flex;gap:8px}
 @media (max-width:1199px){
-  .nav-links,.nav-cta{display:none}
+  .nav-links,.nav-cta,div.nav-cta{display:none}
   .burger{display:inline-flex}
   .nav{padding-left:18px}
 }
@@ -331,15 +332,16 @@ body.hide-ph .ph{outline:none}
 .job .toggle:hover{background:var(--purple)}
 .job.edu h3{font-size:clamp(1.8rem,1.4rem + 1.4vw,2.6rem)}
 
-.work-grid{display:grid;gap:clamp(56px,5vw,40px) clamp(24px,3vw,36px);grid-template-columns:1fr;margin-top:clamp(56px,7vw,90px);position:relative;z-index:2}
+.work-grid{display:grid;gap:56px clamp(20px,2.4vw,30px);align-items:stretch;grid-template-columns:1fr;margin-top:clamp(56px,7vw,90px);position:relative;z-index:2}
 @media (min-width:900px){ .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
-@media (min-width:1200px){ .work-grid{grid-template-columns:repeat(3,minmax(0,1fr))} .folder h3{font-size:clamp(1.8rem,.9rem + 1.2vw,2.3rem)} .folder{padding:32px 26px} }
+@media (min-width:900px) and (max-width:1199px){ .folder:last-child:nth-child(odd){grid-column:1 / -1} }
+@media (min-width:1200px){ .work-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
 .folder h3{hyphens:manual}
-.folder .q{font-family:var(--f-hand);font-size:1.45rem;line-height:1.15;margin:-.4rem 0 .8rem;opacity:.9}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 1.4rem}
-.stats div{border:1.5px solid currentColor;border-radius:12px;padding:10px 8px;text-align:center;opacity:.95}
-.stats b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(1.15rem,.95rem + .5vw,1.45rem);line-height:1;white-space:nowrap}
-.stats span{display:block;font-family:var(--f-mono);font-size:.66rem;line-height:1.3;margin-top:5px;opacity:.85}
+.folder .q{font-family:var(--f-hand);font-size:1.3rem;line-height:1.2;margin:0 0 .7rem;opacity:.9;flex:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:auto 0 1.1rem}
+.stats div{border:1.5px solid currentColor;border-radius:12px;padding:9px 6px;text-align:center;opacity:.95;min-width:0}
+.stats b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(1.1rem,.95rem + .35vw,1.35rem);line-height:1;white-space:nowrap}
+.stats span{display:block;font-family:var(--f-mono);font-size:.64rem;line-height:1.25;margin-top:4px;opacity:.85}
 .links{display:flex;gap:6px;flex-wrap:wrap}
 .more-grid{display:grid;gap:20px;grid-template-columns:1fr;margin-top:28px;position:relative;z-index:2}
 @media (min-width:768px){ .more-grid{grid-template-columns:repeat(2,1fr)} }
@@ -349,17 +351,17 @@ body.hide-ph .ph{outline:none}
 .mini p{margin:0 0 .9rem;color:#4E5266}
 .mini .tags{display:flex;flex-wrap:wrap;gap:6px}
 .mini .tags span{font-family:var(--f-mono);font-size:.75rem;padding:.2em .7em;border:1.5px solid #8E8FA3;border-radius:999px}
-.folder{position:relative;border:2px solid var(--ink);border-radius:0 20px 20px 20px;padding:clamp(26px,3.6vw,42px);background:var(--bg);color:var(--fg);
+.folder{position:relative;border:2px solid var(--ink);border-radius:0 20px 20px 20px;padding:clamp(22px,2.4vw,30px);font-size:.97rem;line-height:1.6;background:var(--bg);color:var(--fg);
   box-shadow:3px 5px 0 var(--ink);display:flex;flex-direction:column;min-height:100%;transition:transform .2s}
 .folder:hover{transform:translateY(-4px) rotate(-.4deg)}
 .folder .tab{position:absolute;left:-2px;bottom:100%;padding:.55rem 1.4rem .4rem;background:var(--bg);color:var(--fg);border:2px solid var(--ink);border-bottom:0;
   border-radius:14px 14px 0 0;font-family:var(--f-mono);font-weight:700;font-size:.85rem}
 .folder .tab::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:4px;background:var(--bg)}
-.folder h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,1.4rem + 1.8vw,3rem);line-height:.95;margin:0 0 .9rem}
-.folder p{margin:0 0 1.6rem;opacity:.88;flex:1}
-.folder .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.folder h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.7rem,1.3rem + 1vw,2.2rem);line-height:.98;margin:0 0 .6rem}
+.folder p{margin:0 0 1.2rem;opacity:.9}
+.folder .fbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 .folder .tags{display:flex;flex-wrap:wrap;gap:8px}
-.folder .tags span{font-family:var(--f-mono);font-size:.82rem;padding:.3em .9em;border:1.5px solid currentColor;border-radius:999px;opacity:.9}
+.folder .tags span{font-family:var(--f-mono);font-size:.75rem;padding:.3em .9em;border:1.5px solid currentColor;border-radius:999px;opacity:.9}
 .code-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:1.1rem;text-decoration:none}
 .code-link u{text-decoration:none;border-bottom:3px solid currentColor}
 
@@ -529,7 +531,8 @@ textarea.field{min-height:156px;resize:vertical}
 .dclock{font-family:var(--f-mono);font-size:clamp(2rem,1.6rem + 1.4vw,2.6rem);letter-spacing:.02em;margin-top:22px;line-height:1}
 .dzone{font-family:var(--f-mono);font-size:.85rem;color:#AEABC0;margin-top:8px}
 .dmood{font-family:var(--f-hand);font-size:1.75rem;color:#9DB3A3;margin-top:22px;line-height:1}
-.soc3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.soc3{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+@media (min-width:640px){ .soc3{grid-template-columns:repeat(4,1fr)} }
 .soc3 a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:106px;text-decoration:none;font-weight:600;transition:transform .15s,box-shadow .15s}
 .soc3 a:hover{transform:translate(-1px,-3px);box-shadow:4px 7px 0 var(--ink)}
 .soc3 svg{width:24px;height:24px}
@@ -674,7 +677,7 @@ footer:hover .bigname{color:#3B4060}
     <a href="#about">About</a><a href="#experience">Experience</a><a href="#learning">Learning</a><a href="#work">Work</a>
     <a href="#achievements">Certificates</a><a href="#blog">Blog</a><a href="#shelf">Shelf</a><a href="#playlist">Playlist</a>
   </nav>
-  <a href="#contact" class="btn btn-dark nav-cta">Say hello</a>
+  <div class="nav-cta"><a href="Varshitha-Kondeti-Resume.pdf" class="btn btn-light" style="min-height:48px;padding:0 1.1rem;font-size:1rem" target="_blank" rel="noopener">Resume</a><a href="#contact" class="btn btn-dark" style="min-height:48px;padding:0 1.3rem;font-size:1rem">Say hello</a></div>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
 </header>
 <div class="drawer hcard" id="drawer" aria-hidden="true">
@@ -684,7 +687,7 @@ footer:hover .bigname{color:#3B4060}
     <a class="dl" href="#achievements">Certificates <span>06</span></a><a class="dl" href="#blog">Blog <span>07</span></a>
     <a class="dl" href="#shelf">Shelf <span>08</span></a><a class="dl" href="#playlist">Playlist <span>09</span></a>
   </nav>
-  <a href="#contact" class="btn btn-dark" style="width:100%;margin-top:16px">Say hello</a>
+  <div style="display:flex;gap:10px;margin-top:16px"><a href="Varshitha-Kondeti-Resume.pdf" class="btn btn-light" style="flex:1" target="_blank" rel="noopener">Resume ↗</a><a href="#contact" class="btn btn-dark" style="flex:1">Say hello</a></div>
 </div>
 
 <main id="main">
@@ -744,7 +747,7 @@ footer:hover .bigname{color:#3B4060}
         <span class="sticker" style="--c:var(--yellow);--r:-8deg;left:-2%;top:2%">ML engineer</span>
         <span class="sticker" style="--c:var(--pink);--r:6deg;right:-4%;top:52%">problem solver</span>
         <span class="sticker" style="--c:var(--green);--r:-4deg;left:-6%;top:70%">☕ runs on coffee</span>
-        <span class="sticker" style="--c:var(--purple);--r:5deg;right:-6%;top:85%">distributed systems</span>
+        <span class="sticker" style="--c:var(--purple);--r:5deg;right:-6%;top:85%">LLMs + RAG</span>
         <span class="avatar-cap">me, drawn at 2am</span>
         <svg class="doodle" viewBox="0 0 40 40" style="left:-6%;top:12%;width:22px" aria-hidden="true"><path d="M20 2 L23 17 L38 20 L23 23 L20 38 L17 23 L2 20 L17 17Z" fill="#435C4B"/></svg>
         <svg class="doodle" viewBox="0 0 60 30" style="left:-2%;top:56%;width:48px" aria-hidden="true"><path d="M2 24 C10 -4, 18 34, 30 8 S 50 20, 58 4" fill="none" stroke="#8C88AB" stroke-width="3" stroke-linecap="round"/></svg>
@@ -769,7 +772,7 @@ footer:hover .bigname{color:#3B4060}
             <li style="display:contents"><button class="tile" tabindex="-1" data-l="a" style="--c:#435C4B;--fg:#F4E9E2;--r:-2deg">A</button></li>
           </ul>
         </div>
-        <p class="tagline">Machine learning engineer who builds ML end to end: training, calibration and deployment, on a distributed-systems foundation.</p>
+        <p class="tagline">Machine learning engineer working on ML and LLMs, building end to end: training, calibration and deployment.</p>
         <p class="psst" id="psst">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h1M10 9h1M14 9h1M18 9h0M6 13h1M10 13h4M18 13h0M7 16h10"/></svg>
           <span id="psst-text">psst, <span id="psst-verb">type</span> <u>my name</u></span>
@@ -777,6 +780,7 @@ footer:hover .bigname{color:#3B4060}
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-dark">Say hello</a>
+          <a href="Varshitha-Kondeti-Resume.pdf" class="btn btn-light" target="_blank" rel="noopener">Resume ↗</a>
           <a href="#blog" class="btn btn-light">Read the blog</a>
         </div>
       </div>
@@ -847,9 +851,9 @@ footer:hover .bigname{color:#3B4060}
       <article class="note reveal">
         <span class="tape"></span>
         <h2 class="pill-head">what's up</h2>
-        <p>I'm a machine learning engineer who likes making complicated systems feel <span class="circled">simple.</span> I've shipped <strong>fraud detection</strong> on live Kafka streams and an <strong>LLM assistant</strong> at Uber, and a <strong>failure-prediction model</strong> at Dell.</p>
+        <p>I'm a machine learning engineer who likes making complicated systems feel <span class="circled">simple.</span> At Uber I built an <strong>LLM assistant</strong> (OpenAI API + LangChain) that cut incident documentation time by <strong>80%</strong>, and shipped <strong>fraud detection</strong> on live Kafka streams.</p>
         <span class="fun">the fun part ⤵</span>
-        <p>I build ML <strong>end to end</strong>: training with PyTorch, scikit-learn and XGBoost, then <strong>calibration</strong>, then deployment with ONNX and FastAPI. Lately that's a surgical-video segmentation model, an NFL win-probability engine and a browser ASL translator.</p>
+        <p>I work with <strong>RAG</strong>, vector search (FAISS, pgvector) and prompt engineering, and I build ML <strong>end to end</strong>: training with PyTorch, scikit-learn and XGBoost, then <strong>calibration</strong>, then deployment with ONNX and FastAPI.</p>
         <p>MS in Computer Science from UT Arlington. I test on real data, not just the validation set, and I <span class="circled">ship what I build</span>.</p>
         <div class="note-foot">
           <a class="x-btn" href="mailto:varshithakondeti3@gmail.com">
@@ -1104,8 +1108,9 @@ footer:hover .bigname{color:#3B4060}
           <div class="dmood" id="dmood">&nbsp;</div>
         </div>
         <div class="soc3">
-          <a class="hcard" href="https://github.com/your-username" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span class="ph">GitHub</span></a>
-          <a class="hcard" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg><span class="ph">LinkedIn</span></a>
+          <a class="hcard" href="Varshitha-Kondeti-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>Resume</span></a>
+          <a class="hcard" href="https://github.com/Varshiireddy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span>GitHub</span></a>
+          <a class="hcard" href="https://www.linkedin.com/in/varshitha-kondeti-vr2002/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg><span>LinkedIn</span></a>
           <a class="hcard" href="mailto:varshithakondeti3@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a>
         </div>
       </aside>
@@ -1119,12 +1124,13 @@ footer:hover .bigname{color:#3B4060}
   <div class="wrap foot">
     <p>© <span id="yr"></span> Varshitha Kondeti</p>
     <nav aria-label="Footer">
-      <a class="ic" href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub (placeholder link)" title="GitHub">
+      <a class="ic" href="https://github.com/Varshiireddy" target="_blank" rel="noopener" aria-label="GitHub profile" title="GitHub">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
-      <a class="ic" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="LinkedIn (placeholder link)" title="LinkedIn">
+      <a class="ic" href="https://www.linkedin.com/in/varshitha-kondeti-vr2002/" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a>
       <a class="ic" href="mailto:varshithakondeti3@gmail.com" aria-label="Email Varshitha" title="Email">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a class="ic" href="Varshitha-Kondeti-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF)" title="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></a>
       <a class="totop" href="#top"><u>Back to top</u></a>
     </nav>
   </div>
@@ -1158,19 +1164,19 @@ const CONTENT = {
   work: [
     { title:'NFL Win-Probability Engine', lang:'Python', bg:'#282C3B', fg:'#F4E9E2',
       q:'After every play, how likely is the home team to win?',
-      text:'Trained on ~470K NFL plays with season splits and GroupKFold by game. A 7-feature NumPy logistic regression beat a tuned XGBoost (0.462) and nflverse\'s production model (0.481), served via FastAPI with CI tests and a live Streamlit dashboard.',
+      text:'Trained on ~470K plays with season splits and GroupKFold by game. A 7-feature NumPy logistic regression beat a tuned XGBoost (0.462) and nflverse\'s production model (0.481).',
       stats:[['0.454','log loss'],['77.7%','accuracy'],['~2 ms','API latency']],
       tags:['NumPy','scikit-learn','XGBoost','FastAPI'],
       links:[{label:'Live demo', href:'https://YOUR-APP.streamlit.app', ph:true},{label:'Code', href:'https://github.com/YOUR-USERNAME/nfl-win-probability', ph:true}] },
     { title:'SurgSight', lang:'PyTorch', bg:'#AEABC0', fg:'#282C3B',
       q:'Surgical tool segmentation that knows when not to be trusted.',
-      text:'U-Net (ResNet-34) for 10-class segmentation of robotic-surgery video, with a calibrated safety layer that flags low-confidence frames under smoke, blood and blur. Exported to ONNX with exact PyTorch parity.',
+      text:'U-Net (ResNet-34) segments robotic-surgery video into 10 classes. A calibrated safety layer flags low-confidence frames under smoke, blood and blur; exported to ONNX with exact parity.',
       stats:[['0.599','val mIoU'],['½ size','FP16, no loss'],['1.5×','faster INT8 CPU']],
       tags:['PyTorch','U-Net','ONNX'],
       links:[{label:'Code', href:'https://github.com/YOUR-USERNAME/SurgSight', ph:true}] },
     { title:'ASL Finger\u00ADspelling Translator', lang:'JavaScript', bg:'#435C4B', fg:'#F4E9E2',
       q:'Sign at your webcam. It reads, types and says the letter.',
-      text:'A 15K-parameter MLP classifies 24 letters from 21 MediaPipe hand landmarks, fully in the browser. Backprop written by hand and a custom autograd engine; a CNN baseline fell to 8% on real users, so the landmark model shipped.',
+      text:'A 15K-parameter MLP reads 24 letters from 21 MediaPipe hand landmarks, fully in the browser. A CNN baseline fell to 8% on real users, so the landmark model shipped.',
       stats:[['88.5%','test'],['80%','real-world hands'],['170×','faster than CNN']],
       tags:['PyTorch','MediaPipe','NumPy','JavaScript'],
       links:[{label:'Live demo', href:'https://YOUR-USERNAME.github.io/asl-translator/', ph:true},{label:'Code', href:'https://github.com/YOUR-USERNAME/asl-translator', ph:true}] },
@@ -1276,7 +1282,7 @@ $('#work-grid').innerHTML = CONTENT.work.map(w => `
     <span class="tab">${esc(w.lang)}</span>
     <h3>${esc(w.title)}</h3><p class="q">${esc(w.q)}</p><p>${esc(w.text)}</p>
     <div class="stats">${w.stats.map(([v,k]) => `<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('')}</div>
-    <div class="foot"><div class="tags">${w.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    <div class="fbar"><div class="tags">${w.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
       <div class="links">${w.links.map(l => `<a class="code-link" href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(w.title)}: ${esc(l.label)}">${l.label === 'Code' ? ghIcon : '↗'}<u class="${l.ph ? 'ph' : ''}">${esc(l.label)}</u></a>`).join('')}</div></div>
   </article>`).join('');
 const bold = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
